@@ -203,7 +203,7 @@ export const generateStreamerChat = async (streamer: Streamer): Promise<ChatMess
     - 20% Short Slang/Emotes (e.g., "W", "GG", "❤️❤️", "😂😂", "💀💀").
 
     ### OUTPUT FORMAT:
-    - Generate exactly **200** unique messages.
+    - Generate exactly **350** unique messages.
     - Return ONLY a JSON array of objects with a "text" property.
     - Example: [{"text": "W stream"}, {"text": "Nadi bro"}, {"text": "Lay7fdk"}]
   `;
@@ -214,7 +214,7 @@ export const generateStreamerChat = async (streamer: Streamer): Promise<ChatMess
       contents: prompt,
       config: {
         temperature: 1.5, // High temperature for maximum variety
-        maxOutputTokens: 8192, // Ensure enough tokens for 200 messages
+        maxOutputTokens: 8192, // Ensure enough tokens for 350 messages
         responseMimeType: "application/json",
         responseSchema: {
           type: Type.ARRAY,
