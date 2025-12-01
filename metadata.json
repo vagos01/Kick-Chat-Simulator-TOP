@@ -1,0 +1,5 @@
+{
+  "name": "Kick Chat Simulator",
+  "description": "An AI-powered tool to simulate and export chat logs for a list of Kick.com streamers using Gemini.",
+  "requestFramePermissions": []
+}
